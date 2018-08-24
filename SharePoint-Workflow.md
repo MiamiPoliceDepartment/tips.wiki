@@ -1,4 +1,6 @@
-The Sharepoint workflow was developed using 'Nintex Workflow for Sharepoint 2013', a drag-and-drop workflow design tool integrated into the MPD's Office365 account. *Note: Nintex does not currently offer native JSON support, so we are forced to hack together a workaround using Regular Expressions. See https://community.nintex.com/thread/4194?commentID=22010#comment-22010*
+The workflow pulls tip data from the web application into SharePoint. It was developed using 'Nintex Workflow for Sharepoint 2013', a drag-and-drop workflow design tool integrated into MPD's Office365 account.
+
+Nintex does not currently offer native JSON support. The app specifications, however, called for JSON. Thus, to make this work, we were forced to hack together a workaround using Regular Expressions. See https://community.nintex.com/thread/4194?commentID=22010#comment-22010*
 
 The workflow consists of the following steps:
 
