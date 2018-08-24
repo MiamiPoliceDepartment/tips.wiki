@@ -1,4 +1,4 @@
-The web app is designed to be simple and lightweight, with minimal dependencies. It is built on the following stack:
+The web app is designed to be lightweight, with minimal dependencies. It is built on the following stack:
 
 * HTML/CSS
 * JavaScript (vanilla ES6 + Babel)
