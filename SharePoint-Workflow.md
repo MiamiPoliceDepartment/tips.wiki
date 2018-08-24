@@ -1,6 +1,6 @@
 The workflow pulls tip data from the web application into SharePoint. It was developed using 'Nintex Workflow for Sharepoint 2013', a drag-and-drop workflow design tool integrated into MPD's Office365 account.
 
-Nintex does not currently offer native JSON support. The app specifications, however, called for JSON. Thus, to make this work, we were forced to use a [RegEx workaround](https://community.nintex.com/thread/4194?commentID=22010#comment-22010).
+Nintex currently [does not support JSON](https://community.nintex.com/thread/4194?commentID=22010#comment-22010). The app specifications, however, called for JSON. Thus, to make this work, we were forced to use a RegEx workaround.
 
 The workflow consists of the following steps:
 
