@@ -9,7 +9,7 @@ The web app is designed to be lightweight, with minimal dependencies. It is buil
 
 The UI asks simple, non-legalistic questions to determine the nature of the crime (robbery, burglary, etc.). It then asks questions about each suspect (up to five). Most questions prompt the user to choose from a set of answer choices; a few ask the user to enter a short description.
 
-Once the app is done asking questions, it `POST`s the tip to the backend, where the tip is temporarily stored in a SQLite database for later retrieval via a RESTful API.
+Once the app is done asking questions, it posts the tip to the backend, where the tip is temporarily stored in a database for later retrieval via a RESTful API.
 
 Every hour, an automated Sharepoint workflow pings the API. If there are any recently submitted tips, the API returns them as a JSON. The workflow parses the JSON, adds each tip to a List, and notifies the appropriate personnel. The workflow then tells the app to erase its database contents. No tip data is permanently stored online.
 
